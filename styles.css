@@ -1,0 +1,138 @@
+body {
+  background: whitesmoke;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20px;
+  
+}
+
+
+/*Calculator body */
+.calculator {
+  background: #111;
+  padding: 20px;
+  width: 300px;
+
+}
+
+
+/* Display screen styles */
+.display input {
+  width: 100%;
+  box-sizing: border-box;
+  background: rgba(55, 55, 126, 0.865);
+  color: white;
+  border: none;
+  font-size: 28px;
+  padding: 15px;
+  text-align: right;
+  border-radius: 20px;
+  margin-bottom: 30px;
+  min-height: 45px;
+
+}
+
+
+/* Button layout using CSS Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+
+}
+
+
+/* Button styles */
+button:not(.operator){
+  height: 31px;
+  font-size: 18px;
+  cursor: pointer;
+  border-radius: 30px;
+  transition: transform 0.1s, background 0.3s;
+
+}
+
+
+/* Hover effect for buttons */
+button:hover {
+  transform: scale(1.05);
+
+}
+
+
+/* Number buttons only*/
+button:not(.clear):not(.equal):not(.operator) {
+  background: #3b3f4a;
+  color: white;
+  border: none;
+
+}
+
+
+/* Operator buttons */
+.operator {
+  color: white;
+  border: none;
+  background: rgb(242, 143, 4);
+
+}
+
+
+/* Clear button */
+.clear {
+  background: #a1a4a2;
+  color: white;
+  border: none;
+  font-weight: bold;
+  grid-column: span 2;
+
+}
+
+
+/* Equal button */
+.equal {
+  background: #a1a4a2;
+  color: white;
+  border: none;
+  font-weight: bold;
+  grid-column: span 2;
+
+}
+
+
+/* History container */
+.history {
+  margin-top: 20px;
+  width: 320px;
+  background: white;
+  padding: 10px;
+  border-radius: 15px;
+ 
+}
+
+
+/* History list styling */
+.history ul {
+  list-style: none;
+  padding: 0px;
+  max-height: 150px;
+  overflow-y: auto;
+
+}
+
+
+/* Individual history item */
+.history li {
+  padding: 5px;
+  border-bottom: 1px solid white;
+  
+}
+
+
+/* Mobile responsiveness */
+@media (max-width: 400px) {
+  .calculator, .history {
+    width: 100%;
+  }
+}
